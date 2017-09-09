@@ -1,7 +1,7 @@
 ## Overview
 The Staubli arm is the lab's most powerful and least developed platform. Please do not use unless you are working with Carl Moser or Connor Novak
 
-[![](https://img.youtube.com/vi/GpRsen4YPf0/0.jpg)](http://www.youtube.com/watch?v=$GpRsen4YPf0 "Click to play on Youtube.com")
+[![](https://img.youtube.com/vi/GpRsen4YPf0/0.jpg)](https://www.youtube.com/watch?v=GpRsen4YPf0 "Click to play on Youtube.com")
 
 ## Commands
 -`wh`: Shows current joint positions
