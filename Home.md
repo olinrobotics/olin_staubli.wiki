@@ -1,12 +1,7 @@
 ## Overview
 The Staubli arm is the lab's most powerful and least developed platform. Please do not use unless you are working with Carl Moser or Connor Novak
 
-## Statistics
-IP Address: 192.168.100.1 <br/>
-
-## Problems
-- Maybe pendant is broken? Pendant doesn't activate when arm turns on.
-- Need to plug into the RS232 ports on both the controller box and the AWCII controller. For that, we need female-female adapters for RS-232. ![Pin Diagram for F->F RS232 connector](https://sc01.alicdn.com/kf/HTB1.OYuFVXXXXcaXVXXq6xXFXXXU/200314698/HTB1.OYuFVXXXXcaXVXXq6xXFXXXU.jpg)
+[![](https://img.youtube.com/vi/GpRsen4YPf0/0.jpg)](http://www.youtube.com/watch?v=$GpRsen4YPf0 "Click to play on Youtube.com")
 
 ## Commands
 -`wh`: Shows current joint positions
