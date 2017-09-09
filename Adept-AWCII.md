@@ -1,4 +1,3 @@
-# Adept AWCII Hardware page
 The Adept AWCII is the main interface to control the arm.
 
 ## Serial Communication
