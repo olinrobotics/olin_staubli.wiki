@@ -1,4 +1,3 @@
-# Electric and Pneumatic System
 The Staubli arm has a 19 pin electric and 5 pneumatic pass throughs from the base of the arm to the forearm. Detailed information can be found starting on page 32 of the [arm manual](https://www.dropbox.com/s/oqp4sriv2i3i4nv/D28045004E.pdf)
 
 ## Electric pass through
